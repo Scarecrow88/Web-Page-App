@@ -1,0 +1,30 @@
+{
+  "name": "web-page-app",
+  "version": "0.0.1",
+  "description": "Pagina web basica con paginacion",
+  "keywords": [
+    "node",
+    "express",
+    "server",
+    "route",
+    "page",
+    "web"
+  ],
+  "license": "MIT",
+  "author": "Scarecrow88",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "dev": "node ./src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.1"
+  }
+}
